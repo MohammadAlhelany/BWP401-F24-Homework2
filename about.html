@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="body">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="./index.html" data-ar="الرئيسة" data-en="Home">Home</a></li>
+                <li><a href="evnets.html" data-ar="النشاطات" data-en="events">events</a></li>
+                <li><a href="./event.html" data-ar="تفاصيل النشاطات" data-en="events detail">events detail</a></li>
+                <li class="active"><a href="./about.html" data-ar="من نحن" data-en="about">about</a></li>
+                <li><a href="./contact.html" data-ar="تواصل" data-en="contact">contact</a></li>
+            </ul>
+            <button><img src="assets/img/close-icon.png"></button>
+        </nav>
+        <div>
+            <h1>
+                Wander Syria
+            </h1>
+            <div><img src="assets/img/logo.jpeg" alt="Logo"></div>
+            <button class="menu">
+                <img src="assets/img/Menu.png" alt="">
+            </button>
+            <button class="moon" id="mode">
+                <img src="assets/img/moon.png" alt="">
+            </button>
+            <div class="language-selector">
+                <img src="assets/img/America.png" alt="English" id="flag-en" class="lang-flag active"
+                    onclick="setLanguage('en')">
+
+                <img src="assets/img/Syria.png" alt="Arabic" id="flag-ar" class="lang-flag" onclick="setLanguage('ar')">
+            </div>
+        </div>
+    </header>
+    <main>
+        <button onclick="topFunction()" id="myBtn" title="Go to top">
+            <img src="assets/img/Arrow.png" alt="Arrow" style="height: 15px;">
+        </button>
+        <section>
+            <h2 data-en="Goal of the Guide" data-ar="هدف الدليل">Goal of the Guide</h2>
+            <p data-en="To make exploring Syria easy, safe, and exciting by offering travelers and locals a trusted source for discovering cultural, family, sport, and musical events."
+                data-ar="جعل استكشاف سوريا سهلاً وآمناً ومثيراً، وذلك بتقديم مصدر موثوق للمسافرين والمحليين لاكتشاف الفعاليات الثقافية والعائلية والرياضية والموسيقية.">
+                To make exploring Syria easy, safe, and exciting by offering travelers and locals a trusted source for
+                discovering cultural, family, sport, and musical events.
+            </p>
+        </section>
+        <hr>
+        <section>
+            <h2 data-en="Vision of Guide" data-ar="رؤية الدليل">Vision of Guide</h2>
+            <p data-en="To become the go-to event and experience hub for Syria, connecting people with the country's rich heritage, vibrant culture, and modern lifestyle—while highlighting the beauty of gathering and discovery."
+                data-ar="أن نصبح المركز المرجعي للفعاليات والتجارب في سوريا، لربط الناس بالتراث الغني للبلاد وثقافتها النابضة بالحياة وأسلوب الحياة العصري— مع تسليط الضوء على جمال التجمّع والاكتشاف.">
+                To become the go-to event and experience hub for Syria, connecting people with the country's rich
+                heritage, vibrant culture, and modern lifestyle—while highlighting the beauty of gathering and
+                discovery.
+            </p>
+        </section>
+        <hr>
+
+        <section>
+            <h2 data-en="Message of Guide" data-ar="رسالة الدليل">Message of Guide</h2>
+            <p data-en='"Syria is alive with stories, sounds, and experiences waiting for you." Whether you\' re seeking
+                tradition, fun, or new adventures, we bring the best events together so you can enjoy Syria at its
+                fullest.'
+                data-ar='"سوريا تنبض بالحياة بالقصص والأصوات والتجارب التي تنتظرك." سواء كنت تبحث عن التقاليد، أو المتعة، أو المغامرات الجديدة، نحن نجمع أفضل الفعاليات لتستمتع بسوريا على أكمل وجه.'>
+                "Syia is alive with stories, sounds, and experiences waiting for you." Whether you`re seeking tradition,
+                fun, or new adventures, we bring the best events togather so you canenjoy Syria at its fullest.
+            </p>
+        </section>
+        <hr>
+
+        <section>
+            <h2 data-en="Criteria for choosing Events" data-ar="معايير اختيار الفعاليات">Criteria for choosing Events
+            </h2>
+            <ol>
+                <li>
+                    <h3 data-en="Relevance:" data-ar="الأهمية:">Relevance:</h3>
+                    <p data-en="must fit into one of the key genres (family, sports, culture, music, etc.)."
+                        data-ar="يجب أن تتناسب مع أحد التصنيفات الرئيسية (العائلية، الرياضية، الثقافية، الموسيقية، إلخ).">
+                        must fit into one of the key genres(family, sports, culture, musices)
+                    </p>
+                </li>
+                <li>
+                    <h3 data-en="Authenticity:" data-ar="الأصالة:">Authenticity:</h3>
+                    <p data-en="events should reflect the real Syrian spirit (local traditions, culture, or genuine experiences)."
+                        data-ar="يجب أن تعكس الفعاليات الروح السورية الحقيقية (التقاليد المحلية، الثقافة، أو التجارب الأصيلة).">
+                        events should reflect the real Syrian spirit(liocal traditions, culture, or genuine
+                        experiences).
+                    </p>
+                </li>
+                <li>
+                    <h3 data-en="Accessibility:" data-ar="سهولة الوصول:">Accessibility:</h3>
+                    <p data-en="affordable or easy for people to join (not ultra-exclusive or confusing)."
+                        data-ar="ميسورة التكلفة أو سهلة الانضمام للناس (ليست حصرية جداً أو مربكة).">
+                        affordable or easy for people to join (not ultra-exclusive or confusing).
+                    </p>
+                </li>
+                <li>
+                    <h3 data-en="Safety & Credibility:" data-ar="السلامة والمصداقية:">Saftey & Credibility:</h3>
+                    <p data-en="only post events from trusted organizers."
+                        data-ar="نشر فعاليات من منظمين موثوق بهم فقط.">
+                        only post events from trusted organizers.
+                    </p>
+                </li>
+                <li>
+                    <h3 data-en="Value:" data-ar="القيمة:">Value:</h3>
+                    <p data-en="events should add culture, entertainment, or social value to the audience."
+                        data-ar="يجب أن تضيف الفعاليات قيمة ثقافية، ترفيهية، أو اجتماعية للجمهور.">
+                        events should add culture, entertainment, or social value to the audience.
+                    </p>
+                </li>
+            </ol>
+        </section>
+        <hr>
+
+        <section>
+            <h2 data-en="Posting Conditions" data-ar="شروط النشر">Posting Conditions</h2>
+            <ul>
+                <li>
+                    <h3 data-en="Clear information:" data-ar="معلومات واضحة:">Clear information:</h3>
+                    <p data-en="Each post should include date, time, location, and ticket/entry details."
+                        data-ar="يجب أن يتضمن كل منشور التاريخ والوقت والموقع وتفاصيل التذكرة/الدخول.">
+                        Each post should include date, time, location,and ticket/entry details.
+                    </p>
+                </li>
+                <li>
+                    <h3 data-en="Visuals First:" data-ar="المرئيات أولاً:">Visuals First:</h3>
+                    <p data-en="Use appealing images or short videos to showcase the event atmosphere."
+                        data-ar="استخدام صور جذابة أو مقاطع فيديو قصيرة لعرض أجواء الفعالية.">
+                        Use appealing images or short videos to showcase the event atmosphere.
+                    </p>
+                </li>
+                <li>
+                    <h3 data-en="Tone:" data-ar="النبرة:">Tone:</h3>
+                    <p data-en="Warm, welcoming, and inspiring—always inviting people to join, never too formal."
+                        data-ar="دافئة، مرحبة، وملهمة—تدعو الناس دائماً للانضمام، ولا تكون رسمية جداً أبداً.">
+                        Warm, welcoming, and inspiring-always inviting people to join, never too formal.
+                    </p>
+                </li>
+                <li>
+                    <h3 data-en="Consistency:" data-ar="الاتساق:">Consistency:</h3>
+                    <p data-en="Post events regularly (weekly roundup or upcoming highlights)."
+                        data-ar="نشر الفعاليات بانتظام (ملخص أسبوعي أو أبرز الأحداث القادمة).">
+                        Post events regularly(weekly roundup or upcoming highlights).
+                    </p>
+                </li>
+                <li>
+                    <h3 data-en="Engagement:" data-ar="التفاعل:">Engagement:</h3>
+                    <p data-en="encourage followers to share their experiences, photos, or reviews."
+                        data-ar="تشجيع المتابعين على مشاركة تجاربهم، صورهم، أو مراجعاتهم.">
+                        encourage followers to share their experiencees, photos, or reviews.
+                    </p>
+                </li>
+            </ul>
+        </section>
+        <hr>
+        <section>
+            <h2 data-ar="أسماء الطلبة" data-en="students' name:">students' name:</h2>
+            <ul id="student">
+                <li class="user">
+                    <p>Amr shairea: amr_306948 <br></p>
+                    <img src="assets/img/Amr.jpeg" alt="" class="photo">
+                </li>
+                <li class="user">
+                    <p>Mohammad Alhelany: mohammad_303008 <br></p>
+                    <img src="assets/img/muhammed.jpeg" alt="" class="photo">
+                </li>
+                <li class="user">
+                    <p>AbdAlrahman saer BouzAlasal: abdalrahman_287072 <br></p>
+                    <img src="assets/img/Abd_ulrahman.jpeg" alt="" class="photo">
+                </li>
+            </ul>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <img src="assets/img/Facebook.png" alt="">
+            <img src="assets/img/Telegram.png" alt="">
+            <img src="assets/img/LinkedIn.png" alt="">
+            <img src="assets/img/Instagram.png" alt="">
+        </div>
+        <p data-ar="جميع الحقوق محفوظة ٢٠٢٥" data-en="all rights reserved 2025">all rights reserved 2025
+        </p>
+    </footer>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

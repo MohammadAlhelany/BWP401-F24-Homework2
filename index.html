@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wander Syria</title>
+    <link rel="icon" type="image/jpg" href="assets/img/Wander Sryia.jpg">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="body">
+    <header>
+
+        <nav>
+            <ul>
+                <li class="active"><a href="./index.html" data-ar="الرئيسة" data-en="Home">Home</a></li>
+                <li><a href="evnets.html" data-ar="النشاطات" data-en="events">events</a></li>
+                <li><a href="./event.html" data-ar="تفاصيل النشاطات" data-en="events detail">events detail</a></li>
+                <li><a href="./about.html" data-ar="من نحن" data-en="about">about</a></li>
+                <li><a href="./contact.html" data-ar="تواصل" data-en="contact">contact</a></li>
+            </ul>
+            <button><img src="assets/img/close-icon.png"></button>
+        </nav>
+        <div>
+            <h1>
+                Wander Syria
+            </h1>
+            <div><img src="assets/img/logo.jpeg" alt="Logo"></div>
+            <button class="menu">
+                <img src="assets/img/Menu.png" alt="" id="modeimg">
+            </button>
+            <button class="moon" id="mode">
+                <img src="assets/img/moon.png" alt="">
+            </button>
+            <div class="language-selector">
+                <img src="assets/img/America.png" alt="English" id="flag-en" class="lang-flag active"
+                    onclick="setLanguage('en')">
+
+                <img src="assets/img/Syria.png" alt="Arabic" id="flag-ar" class="lang-flag" onclick="setLanguage('ar')">
+            </div>
+        </div>
+        <button>
+
+    </header>
+    <main>
+        <button onclick="topFunction()" id="myBtn" title="Go to top" data-en-title="Go to top"
+            data-ar-title="الذهاب إلى الأعلى">
+            <img src="assets/img/Arrow.png" alt="Arrow" style="height: 15px;">
+        </button>
+        <div class="text-center section1-title" data-en="Highlighted" data-ar="الأبرز">
+            Highlighted
+        </div>
+
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-auto card1">
+                    <div class="card" style="width: 18rem;">
+                        <div id="carouselExample" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="assets/img/Family/Outdoor Movie Night.png" class="d-block w-100">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="assets/img/Family/Outdoor Movie Night 2.png" class="d-block w-100" alt="...">
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample"
+                                    data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample"
+                                    data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title" data-en="Outdoor Movie Night" data-ar="ليلة فلم في الفلاء">
+                                    Outdoor Movie Night</h5>
+                                <p class="card-text"
+                                    data-en="Bring your blankets and enjoy a family-friendly movie under the stars. Food stalls and popcorn available."
+                                    data-ar="أحضروا بطانياتكم واستمتعوا بفلم عائلي تحت النجوم. تتوفر أكشاك الطعام والفشار.">
+                                    Bring your blankets and enjoy a family-friendly movie under
+                                    the stars.
+                                    Food stalls
+                                    and popcorn available.</p>
+
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal" data-ar="تفاصيل النشاط" data-en="Event Details">
+                                    Event Details
+                                </button>
+
+                                <div class="modal fade" id="exampleModal" tabindex="-1"
+                                    aria-labelledby="exampleModalLabel" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h1 class="modal-title fs-5" id="exampleModalLabel"
+                                                    data-en="Event Details" data-ar="تفاصيل النشاط">Event Details</h1>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                    aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <ul>
+                                                    <li data-en="Date: Friday, October 18, 2025"
+                                                        data-ar="التاريخ: الجمعة، 18 أكتوبر 2025">Date: Friday, October
+                                                        18, 2025</li>
+                                                    <br>
+                                                    <li data-en="Time: 7:00 PM – 10:00 PM"
+                                                        data-ar="الوقت: 7:00 مساءً – 10:00 مساءً">Time: 7:00 PM – 10:00
+                                                        PM</li>
+                                                    <br>
+                                                    <li data-en="Location: Central Park, Damascus"
+                                                        data-ar="الموقع: سنترال بارك، دمشق">Location: Central Park,
+                                                        Damascus</li>
+                                                    <br>
+                                                    <li data-en="Details: Bring your blankets and enjoy a family-friendly movie under the stars. Food stalls and popcorn available."
+                                                        data-ar="التفاصيل: أحضروا بطانياتكم واستمتعوا بفلم عائلي تحت النجوم. تتوفر أكشاك الطعام والفشار.">
+                                                        Details: Bring your blankets and enjoy a family-friendly movie
+                                                        under
+                                                        the stars. Food stalls
+                                                        and popcorn available.</li>
+                                                </ul>
+                                            </div>
+                                            <div class="modal-footer">
+                                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                                    data-en="Close" data-ar="إغلاق">Close</button>
+                                                <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                                    data-ar="احجز تذكرة">Get a ticket</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-auto card2">
+                    <div class="card" style="width: 18rem;">
+                        <div id="carouselExample2" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active carousel-card1">
+                                    <img src="assets/img/Sports/Olympics.png" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="assets/img/Sports/Olympics 2.png" class="d-block w-100" alt="...">
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample2"
+                                    data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#carouselExample2"
+                                    data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden">Next</span>
+                                </button>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title" data-en="Olympics" data-ar="الألعاب الأولمبية">Olympics</h5>
+                                <p class="card-text"
+                                    data-en="A celebration of sportsmanship and talent among Syrian youth, featuring athletics, swimming, and team sports."
+                                    data-ar="احتفال بالروح الرياضية والموهبة بين الشباب السوري، يضم ألعاب القوى والسباحة والرياضات الجماعية.">
+                                    A celebration of sportsmanship and talent among Syrian youth, featuring
+                                    athletics,
+                                    swimming, and team sports.</p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                                    data-bs-target="#exampleModal2" data-en="Event Details" data-ar="تفاصيل النشاط">
+                                    Event Details
+                                </button>
+
+                                <div class="modal fade" id="exampleModal2" tabindex="-1"
+                                    aria-labelledby="exampleModalLabel2" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h1 class="modal-title fs-5" id="exampleModalLabel2"
+                                                    data-en="Event Details" data-ar="تفاصيل النشاط">Event Details</h1>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                    aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <ul>
+                                                    <li data-en="Date: December 1–5, 2025"
+                                                        data-ar="التاريخ: 1-5 ديسمبر 2025">Date: December 1–5, 2025</li>
+                                                    <br>
+                                                    <li data-en="Time: 9:00 AM – 6:00 PM daily"
+                                                        data-ar="الوقت: 9:00 صباحًا – 6:00 مساءً يومياً">Time: 9:00 AM –
+                                                        6:00 PM daily</li>
+                                                    <br>
+                                                    <li data-en="Location: Latakia Sports Complex"
+                                                        data-ar="الموقع: مجمع اللاذقية الرياضي">Location: Latakia Sports
+                                                        Complex</li>
+                                                    <br>
+                                                    <li data-en="A celebration of sportsmanship and talent among Syrian youth, featuring athletics, swimming, and team sports."
+                                                        data-ar="احتفال بالروح الرياضية والموهبة بين الشباب السوري، يضم ألعاب القوى والسباحة والرياضات الجماعية.">
+                                                        A celebration of sportsmanship and talent among Syrian youth,
+                                                        featuring athletics, swimming,
+                                                        and team sports.</li>
+                                                </ul>
+                                            </div>
+                                            <div class="modal-footer">
+                                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                                    data-en="Close" data-ar="إغلاق">Close</button>
+                                                <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                                    data-ar="احجز تذكرة">Get a ticket</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <div class="text-center section1-title mt-5" data-en="Sections" data-ar="الأقسام">
+            Sections
+        </div>
+
+
+        <div class="container">
+
+            <div class="row mt-3 justify-content-center" id="filter-buttons">
+                <div class="col-auto">
+                    <button class="btn mb-2 me-1 active" data-filter="all" data-en="Show all" data-ar="عرض الكل">Show
+                        all</button>
+                    <button class="btn mb-2 mx-1" data-filter="family" data-en="Family" data-ar="عائلي">Family</button>
+                    <button class="btn mb-2 mx-1" data-filter="musical" data-en="Musical"
+                        data-ar="موسيقي">Musical</button>
+                    <button class="btn mb-2 mx-1" data-filter="sports" data-en="Sports" data-ar="رياضي">Sports</button>
+                    <button class="btn mb-2 mx-1" data-filter="culture" data-en="Culture"
+                        data-ar="ثقافي">Culture</button>
+                </div>
+            </div>
+
+            <div class="row px-2 mt-4 gap-3 justify-content-center" id="filterable-cards">
+
+                <div class="card p-0" data-name="family">
+                    <img src="assets/img/Family/Joyland.png" alt="img" />
+                    <div class="card-body">
+                        <h6 class="card-title" data-en="Joyland" data-ar="جويلاند">Joyland</h6>
+                        <p class="card-text"
+                            data-en="A fun-filled amusement park experience with rides, games, and kids’ shows. Tickets available at the gate."
+                            data-ar="تجربة ممتعة في مدينة ملاهي مليئة بالألعاب والعروض للأطفال. التذاكر متوفرة عند البوابة.">
+                            A fun-filled amusement park experience with rides, games, and kids’ shows.
+                            Tickets
+                            available at the gate.</p>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#familyCard1" data-en="Event Details" data-ar="تفاصيل النشاط">
+                            Event Details
+                        </button>
+                        <div class="modal fade" id="familyCard1" tabindex="-1" aria-labelledby="familyCard1"
+                            aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h1 class="modal-title fs-5" id="familyCard1" data-en="Event Details"
+                                            data-ar="تفاصيل النشاط">Event Details</h1>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <ul>
+                                            <li data-en="Date: Every weekend in October"
+                                                data-ar="التاريخ: كل عطلة نهاية أسبوع في أكتوبر">Date: Every weekend in
+                                                October</li>
+                                            <br>
+                                            <li data-en="Time: 10:00 AM – 8:00 PM"
+                                                data-ar="الوقت: 10:00 صباحاً – 8:00 مساءً">Time: 10:00 AM – 8:00 PM</li>
+                                            <br>
+                                            <li data-en="Location: Joy Land Amusement Park, Aleppo"
+                                                data-ar="الموقع: مدينة جوي لاند الترفيهية، حلب">Location: Joy Land
+                                                Amusement Park, Aleppo</li>
+                                            <br>
+                                            <li data-en="Details: A fun-filled amusement park experience with rides, games, and kids’ shows. Tickets available at the gate."
+                                                data-ar="التفاصيل: تجربة ممتعة في مدينة ملاهي مليئة بالألعاب والعروض للأطفال. التذاكر متوفرة عند البوابة.">
+                                                Details: A fun-filled amusement park experience with rides, games, and
+                                                kids’
+                                                shows. Tickets available at the gate.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                            data-en="Close" data-ar="إغلاق">Close</button>
+                                        <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                            data-ar="احجز تذكرة">Get a ticket</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card p-0" data-name="family">
+                    <img src="assets/img/Family/Outdoor Movie Night.png" alt="img" />
+                    <div class="card-body">
+                        <h6 class="card-title" data-en="Outdoor Movie Night" data-ar="ليلة فلم في الفلاء">Outdoor Movie
+                            Night</h6>
+                        <p class="card-text"
+                            data-en="Bring your blankets and enjoy a family-friendly movie under the stars. Food stalls and popcorn available."
+                            data-ar="أحضروا بطانياتكم واستمتعوا بفلم عائلي تحت النجوم. تتوفر أكشاك الطعام والفشار.">
+                            Bring your blankets and enjoy a family-friendly movie under the stars. Food
+                            stalls and
+                            popcorn available.</p>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#familyCard2" data-en="Event Details" data-ar="تفاصيل النشاط">
+                            Event Details
+                        </button>
+                        <div class="modal fade" id="familyCard2" tabindex="-1" aria-labelledby="familyCard2"
+                            aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h1 class="modal-title fs-5" id="familyCard2" data-en="Event Details"
+                                            data-ar="تفاصيل النشاط">Event Details</h1>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <ul>
+                                            <li data-en="Date: Friday, October 18, 2025"
+                                                data-ar="التاريخ: الجمعة، 18 أكتوبر 2025">Date: Friday, October 18, 2025
+                                            </li>
+                                            <br>
+                                            <li data-en="Time: 7:00 PM – 10:00 PM"
+                                                data-ar="الوقت: 7:00 مساءً – 10:00 مساءً">Time: 7:00 PM – 10:00 PM</li>
+                                            <br>
+                                            <li data-en="Location: Central Park, Damascus"
+                                                data-ar="الموقع: سنترال بارك، دمشق">Location: Central Park, Damascus
+                                            </li>
+                                            <br>
+                                            <li data-en="Details: Bring your blankets and enjoy a family-friendly movie under the stars. Food stalls and popcorn available."
+                                                data-ar="التفاصيل: أحضروا بطانياتكم واستمتعوا بفلم عائلي تحت النجوم. تتوفر أكشاك الطعام والفشار.">
+                                                Details: Bring your blankets and enjoy a family-friendly movie under the
+                                                stars. Food stalls and popcorn available.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                            data-en="Close" data-ar="إغلاق">Close</button>
+                                        <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                            data-ar="احجز تذكرة">Get a ticket</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class="card p-0" data-name="culture">
+                    <img src="assets/img/Cultural/Art Gallery.png" alt="img" />
+                    <div class="card-body">
+                        <h6 class="card-title" data-en="Art Gallery Exhibition" data-ar="معرض صالة الفن">Art Gallery
+                            Exhibition</h6>
+                        <p class="card-text"
+                            data-en="Showcasing contemporary Syrian artists and their works. Guided tours available on weekends."
+                            data-ar="عرض أعمال لفنانين سوريين معاصرين. جولات إرشادية متاحة في عطلات نهاية الأسبوع.">
+                            Showcasing contemporary Syrian artists and their works. Guided tours available
+                            on
+                            weekends.</p>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#cultureCard1" data-en="Event Details" data-ar="تفاصيل النشاط">
+                            Event Details
+                        </button>
+                        <div class="modal fade" id="cultureCard1" tabindex="-1" aria-labelledby="cultureCard1"
+                            aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h1 class="modal-title fs-5" id="cultureCard1" data-en="Event Details"
+                                            data-ar="تفاصيل النشاط">Event Details</h1>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <ul>
+                                            <li data-en="October 15–30, 2025" data-ar="15-30 أكتوبر 2025">October 15–30,
+                                                2025</li>
+                                            <br>
+                                            <li data-en="Time: 10:00 AM – 6:00 PM"
+                                                data-ar="الوقت: 10:00 صباحاً – 6:00 مساءً">Time: 10:00 AM – 6:00 PM</li>
+                                            <br>
+                                            <li data-en="Location: Aleppo Fine Arts Gallery"
+                                                data-ar="الموقع: صالة الفنون الجميلة بحلب">Location: Aleppo Fine Arts
+                                                Gallery</li>
+                                            <br>
+                                            <li data-en="Details: Showcasing contemporary Syrian artists and their works. Guided tours available on weekends."
+                                                data-ar="التفاصيل: عرض أعمال لفنانين سوريين معاصرين. جولات إرشادية متاحة في عطلات نهاية الأسبوع.">
+                                                Details: Showcasing contemporary Syrian artists and their works. Guided
+                                                tours available on weekends.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                            data-en="Close" data-ar="إغلاق">Close</button>
+                                        <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                            data-ar="احجز تذكرة">Get a ticket</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="card p-0" data-name="culture">
+                    <img src="assets/img/Cultural/Syrian Museum.png" alt="img" />
+                    <div class="card-body">
+                        <h6 class="card-title" data-en="Museum Tour" data-ar="جولة المتحف">Museum Tour</h6>
+                        <p class="card-text"
+                            data-en="Guided tours exploring Syria’s rich heritage, from ancient artifacts to Islamic art."
+                            data-ar="جولات إرشادية تستكشف التراث الغني لسوريا، من القطع الأثرية القديمة إلى الفن الإسلامي.">
+                            Guided tours exploring Syria’s rich heritage, from ancient artifacts to Islamic
+                            art.</p>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#cultureCard2" data-en="Event Details" data-ar="تفاصيل النشاط">
+                            Event Details
+                        </button>
+                        <div class="modal fade" id="cultureCard2" tabindex="-1" aria-labelledby="cultureCard2"
+                            aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h1 class="modal-title fs-5" id="cultureCard2" data-en="Event Details"
+                                            data-ar="تفاصيل النشاط">Event Details</h1>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <ul>
+                                            <li data-en="Date: Daily tours in October & November"
+                                                data-ar="التاريخ: جولات يومية في أكتوبر ونوفمبر">Date: Daily tours in
+                                                October & November</li>
+                                            <br>
+                                            <li data-en="Time: 11:00 AM & 3:00 PM"
+                                                data-ar="الوقت: 11:00 صباحاً و 3:00 مساءً">Time: 11:00 AM & 3:00 PM</li>
+                                            <br>
+                                            <li data-en="Location: National Museum of Damascus"
+                                                data-ar="الموقع: المتحف الوطني بدمشق">Location: National Museum of
+                                                Damascus</li>
+                                            <br>
+                                            <li data-en="Details: Guided tours exploring Syria’s rich heritage, from ancient artifacts to Islamic art."
+                                                data-ar="التفاصيل: جولات إرشادية تستكشف التراث الغني لسوريا، من القطع الأثرية القديمة إلى الفن الإسلامي.">
+                                                Details: Guided tours exploring Syria’s rich heritage, from ancient
+                                                artifacts to Islamic art.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                            data-en="Close" data-ar="إغلاق">Close</button>
+                                        <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                            data-ar="احجز تذكرة">Get a ticket</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="card p-0" data-name="musical">
+                    <img src="assets/img/Musical/Live Jazz Night.png" alt="img" />
+                    <div class="card-body">
+                        <h6 class="card-title" data-en="Live Jazz Night" data-ar="ليلة جاز حية">Live Jazz Night</h6>
+                        <p class="card-text"
+                            data-en="Experience the soulful rhythms of live jazz in a cozy atmosphere. Reservations recommended."
+                            data-ar="استمتع بإيقاعات الجاز الحية المؤثرة في جو حميمي. يوصى بالحجز المسبق.">Experience
+                            the soulful rhythms of live jazz in a cozy atmosphere. Reservations
+                            recommended.</p>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#musicalCard1" data-en="Event Details" data-ar="تفاصيل النشاط">
+                            Event Details
+                        </button>
+                        <div class="modal fade" id="musicalCard1" tabindex="-1" aria-labelledby="musicalCard1"
+                            aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h1 class="modal-title fs-5" id="musicalCard1" data-en="Event Details"
+                                            data-ar="تفاصيل النشاط">Event Details</h1>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <ul>
+                                            <li data-en="Date: Thursday, October 24, 2025"
+                                                data-ar="التاريخ: الخميس، 24 أكتوبر 2025">Date: Thursday, October 24,
+                                                2025</li>
+                                            <br>
+                                            <li data-en="Time: 8:00 PM – 11:00 PM"
+                                                data-ar="الوقت: 8:00 مساءً – 11:00 مساءً">Time: 8:00 PM – 11:00 PM</li>
+                                            <br>
+                                            <li data-en="Location: Old Damascus Café & Lounge"
+                                                data-ar="الموقع: مقهى ولاونج دمشق القديمة">Location: Old Damascus Café &
+                                                Lounge</li>
+                                            <br>
+                                            <li data-en="Details: Experience the soulful rhythms of live jazz in a cozy atmosphere."
+                                                data-ar="التفاصيل: استمتع بإيقاعات الجاز الحية المؤثرة في جو حميمي.">
+                                                Details: Experience the soulful rhythms of live jazz in a cozy
+                                                atmosphere.
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                            data-en="Close" data-ar="إغلاق">Close</button>
+                                        <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                            data-ar="احجز تذكرة">Get a ticket</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="card p-0" data-name="musical">
+                    <img src="assets/img/Musical/Opera Concert.png" alt="img" />
+                    <div class="card-body">
+                        <h6 class="card-title" data-en="Opera Concert" data-ar="حفل أوبرا">Opera Concert</h6>
+                        <p class="card-text"
+                            data-en="A night of classical opera performances by Syrian and international artists. Formal dress code recommended. Tickets available online."
+                            data-ar="ليلة من عروض الأوبرا الكلاسيكية لفنانين سوريين ودوليين. يوصى بالزي الرسمي. التذاكر متاحة عبر الإنترنت.">
+                            A night of classical opera performances by Syrian and international artists.
+                            Formal dress
+                            code recommended. Tickets available online.</p>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#musicalCard2" data-en="Event Details" data-ar="تفاصيل النشاط">
+                            Event Details
+                        </button>
+                        <div class="modal fade" id="musicalCard2" tabindex="-1" aria-labelledby="musicalCard2"
+                            aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h1 class="modal-title fs-5" id="musicalCard2" data-en="Event Details"
+                                            data-ar="تفاصيل النشاط">Event Details</h1>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <ul>
+                                            <li data-en="Date: Saturday, November 9, 2025"
+                                                data-ar="التاريخ: السبت، 9 نوفمبر 2025">Date: Saturday, November 9, 2025
+                                            </li>
+                                            <br>
+                                            <li data-en="Time: 7:30 PM – 9:30 PM"
+                                                data-ar="الوقت: 7:30 مساءً – 9:30 مساءً">Time: 7:30 PM – 9:30 PM</li>
+                                            <br>
+                                            <li data-en="Location: Damascus Opera House"
+                                                data-ar="الموقع: دار الأوبرا بدمشق">Location: Damascus Opera House</li>
+                                            <br>
+                                            <li data-en="Details: A night of classical opera performances by Syrian and international artists. Formal dress code recommended. Tickets available online."
+                                                data-ar="التفاصيل: ليلة من عروض الأوبرا الكلاسيكية لفنانين سوريين ودوليين. يوصى بالزي الرسمي. التذاكر متاحة عبر الإنترنت.">
+                                                Details: A night of classical opera performances by Syrian and
+                                                international
+                                                artists. Formal dress code recommended. Tickets available online.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                            data-en="Close" data-ar="إغلاق">Close</button>
+                                        <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                            data-ar="احجز تذكرة">Get a ticket</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="card p-0" data-name="sports">
+                    <img src="assets/img/Sports/Marathon.png" alt="img" />
+                    <div class="card-body">
+                        <h6 class="card-title" data-en="Marathon" data-ar="الماراثون">Marathon</h6>
+                        <p class="card-text"
+                            data-en="Join runners from across the country for a marathon promoting health and unity. Categories for professionals and amateurs. Registration required."
+                            data-ar="انضم إلى العدائين من جميع أنحاء البلاد في ماراثون لتعزيز الصحة والوحدة. فئات للمحترفين والهواة. التسجيل مطلوب.">
+                            Join runners from across the country for a marathon promoting health and unity.
+                            Categories for professionals and amateurs. Registration required.</p>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal2" data-en="Event Details" data-ar="تفاصيل النشاط">
+                            Event Details
+                        </button>
+                        <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel2"
+                            aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h1 class="modal-title fs-5" id="exampleModalLabel2" data-en="Event Details"
+                                            data-ar="تفاصيل النشاط">Event Details</h1>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <ul>
+                                            <li data-en="Date: Sunday, November 3, 2025"
+                                                data-ar="التاريخ: الأحد، 3 نوفمبر 2025">Date: Sunday, November 3, 2025
+                                            </li>
+                                            <br>
+                                            <li data-en="Time: 6:00 AM – 1:00 PM"
+                                                data-ar="الوقت: 6:00 صباحاً – 1:00 ظهراً">Time: 6:00 AM – 1:00 PM</li>
+                                            <br>
+                                            <li data-en="Location: Damascus City Streets (starting from Umayyad Square)"
+                                                data-ar="الموقع: شوارع مدينة دمشق (بدءاً من ساحة الأمويين)">Location:
+                                                Damascus City Streets (starting from Umayyad Square)</li>
+                                            <br>
+                                            <li data-en="Details: Join runners from across the country for a marathon promoting health and unity. Categories for professionals and amateurs."
+                                                data-ar="التفاصيل: انضم إلى العدائين من جميع أنحاء البلاد في ماراثون لتعزيز الصحة والوحدة. فئات للمحترفين والهواة.">
+                                                Details: Join runners from across the country for a marathon promoting
+                                                health and unity. Categories for professionals and amateurs. </li>
+                                        </ul>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                            data-en="Close" data-ar="إغلاق">Close</button>
+                                        <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                            data-ar="احجز تذكرة">Get a ticket</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <div class="card p-0" data-name="sports">
+                    <img src="assets/img/Sports/Olympics.png" alt="img" />
+                    <div class="card-body">
+                        <h6 class="card-title" data-en="Olympics" data-ar="الألعاب الأولمبية">Olympics</h6>
+                        <p class="card-text"
+                            data-en="A celebration of sportsmanship and talent among Syrian youth, featuring athletics, swimming, and team sports."
+                            data-ar="احتفال بالروح الرياضية والموهبة بين الشباب السوري، يضم ألعاب القوى والسباحة والرياضات الجماعية.">
+                            A celebration of sportsmanship and talent among Syrian youth,
+                            featuring
+                            athletics,
+                            swimming, and team sports.</p>
+                        <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#exampleModal2" data-en="Event Details" data-ar="تفاصيل النشاط">
+                            Event Details
+                        </button>
+                        <div class="modal fade" id="exampleModal2" tabindex="-1" aria-labelledby="exampleModalLabel2"
+                            aria-hidden="true">
+                            <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                <div class="modal-content">
+                                    <div class="modal-header">
+                                        <h1 class="modal-title fs-5" id="exampleModalLabel2" data-en="Event Details"
+                                            data-ar="تفاصيل النشاط">Event Details</h1>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                            aria-label="Close"></button>
+                                    </div>
+                                    <div class="modal-body">
+                                        <ul>
+                                            <li data-en="Date: December 1–5, 2025" data-ar="التاريخ: 1-5 ديسمبر 2025">
+                                                Date: December 1–5, 2025</li>
+                                            <br>
+                                            <li data-en="Time: 9:00 AM – 6:00 PM daily"
+                                                data-ar="الوقت: 9:00 صباحاً – 6:00 مساءً يومياً">Time: 9:00 AM – 6:00 PM
+                                                daily</li>
+                                            <br>
+                                            <li data-en="Location: Latakia Sports Complex"
+                                                data-ar="الموقع: مجمع اللاذقية الرياضي">Location: Latakia Sports Complex
+                                            </li>
+                                            <br>
+                                            <li data-en="A celebration of sportsmanship and talent among Syrian youth, featuring athletics, swimming, and team sports."
+                                                data-ar="احتفال بالروح الرياضية والموهبة بين الشباب السوري، يضم ألعاب القوى والسباحة والرياضات الجماعية.">
+                                                A celebration of sportsmanship and talent among Syrian youth,
+                                                featuring
+                                                athletics, swimming,
+                                                and team sports.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="modal-footer">
+                                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                            data-en="Close" data-ar="إغلاق">Close</button>
+                                        <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                            data-ar="احجز تذكرة">Get a ticket</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+        <div class="text-center section1-title mt-5" data-en="Recently Added" data-ar="أُضيف حديثاً">
+            Recently Added
+        </div>
+
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-auto card1">
+                    <div class="card" style="width: 18rem;">
+                        <div id="card1Section3" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="assets/img/Family/Outdoor Movie Night.png" class="d-block w-100">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="assets/img/Family/Outdoor Movie Night 2.png" class="d-block w-100" alt="...">
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#card1Section3"
+                                    data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden" data-en="Previous" data-ar="السابق">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#card1Section3"
+                                    data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden" data-en="Next" data-ar="التالي">Next</span>
+                                </button>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title" data-en="Outdoor Movie Night" data-ar="ليلة فلم في الهواء الطلق">
+                                    Outdoor Movie Night</h5>
+                                <p class="card-text"
+                                    data-en="Bring your blankets and enjoy a family-friendly movie under the stars. Food stalls and popcorn available."
+                                    data-ar="أحضروا بطانياتكم واستمتعوا بفلم عائلي تحت النجوم. تتوفر أكشاك الطعام والفشار.">
+                                    Bring your blankets and enjoy a family-friendly movie under the
+                                    stars.
+                                    Food stalls
+                                    and popcorn available.</p>
+
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                                    data-bs-target="#card1Section3Modal" data-en="Event Details"
+                                    data-ar="تفاصيل النشاط">
+                                    Event Details
+                                </button>
+
+                                <div class="modal fade" id="card1Section3Modal" tabindex="-1"
+                                    aria-labelledby="card1Section3Modal" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h1 class="modal-title fs-5" id="card1Section3Modal"
+                                                    data-en="Event Details" data-ar="تفاصيل النشاط">Event Details</h1>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                    aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <ul>
+                                                    <li data-en="Date: Friday, October 18, 2025"
+                                                        data-ar="التاريخ: الجمعة، 18 أكتوبر 2025">Date: Friday, October
+                                                        18, 2025</li>
+                                                    <br>
+                                                    <li data-en="Time: 7:00 PM – 10:00 PM"
+                                                        data-ar="الوقت: 7:00 مساءً – 10:00 مساءً">Time: 7:00 PM – 10:00
+                                                        PM</li>
+                                                    <br>
+                                                    <li data-en="Location: Central Park, Damascus"
+                                                        data-ar="الموقع: سنترال بارك، دمشق">Location: Central Park,
+                                                        Damascus</li>
+                                                    <br>
+                                                    <li data-en="Details: Bring your blankets and enjoy a family-friendly movie under the stars. Food stalls and popcorn available."
+                                                        data-ar="التفاصيل: أحضروا بطانياتكم واستمتعوا بفلم عائلي تحت النجوم. تتوفر أكشاك الطعام والفشار.">
+                                                        Details: Bring your blankets and enjoy a family-friendly movie
+                                                        under
+                                                        the stars. Food stalls
+                                                        and popcorn available.</li>
+                                                </ul>
+                                            </div>
+                                            <div class="modal-footer">
+                                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                                    data-en="Close" data-ar="إغلاق">Close</button>
+                                                <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                                    data-ar="احجز تذكرة">Get a ticket</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-auto card2">
+                    <div class="card" style="width: 18rem;">
+                        <div id="card2Section3" class="carousel slide">
+                            <div class="carousel-inner">
+                                <div class="carousel-item active carousel-card1">
+                                    <img src="assets/img/Sports/Olympics.png" class="d-block w-100" alt="...">
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="assets/img/Sports/Olympics 2.png" class="d-block w-100" alt="...">
+                                </div>
+                                <button class="carousel-control-prev" type="button" data-bs-target="#card2Section3"
+                                    data-bs-slide="prev">
+                                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden" data-en="Previous" data-ar="السابق">Previous</span>
+                                </button>
+                                <button class="carousel-control-next" type="button" data-bs-target="#card2Section3"
+                                    data-bs-slide="next">
+                                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                    <span class="visually-hidden" data-en="Next" data-ar="التالي">Next</span>
+                                </button>
+                            </div>
+                            <div class="card-body">
+                                <h5 class="card-title" data-en="Olympics" data-ar="الألعاب الأولمبية">Olympics</h5>
+                                <p class="card-text"
+                                    data-en="A celebration of sportsmanship and talent among Syrian youth, featuring athletics, swimming, and team sports."
+                                    data-ar="احتفال بالروح الرياضية والموهبة بين الشباب السوري، يضم ألعاب القوى والسباحة والرياضات الجماعية.">
+                                    A celebration of sportsmanship and talent among Syrian youth,
+                                    featuring
+                                    athletics,
+                                    swimming, and team sports.</p>
+                                <button type="button" class="btn btn-primary" data-bs-toggle="modal"
+                                    data-bs-target="#card2Section3Modal" data-en="Event Details"
+                                    data-ar="تفاصيل النشاط">
+                                    Event Details
+                                </button>
+
+                                <div class="modal fade" id="card2Section3Modal" tabindex="-1"
+                                    aria-labelledby="card2Section3Modal" aria-hidden="true">
+                                    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                                        <div class="modal-content">
+                                            <div class="modal-header">
+                                                <h1 class="modal-title fs-5" id="card2Section3Modal"
+                                                    data-en="Event Details" data-ar="تفاصيل النشاط">Event Details</h1>
+                                                <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                                    aria-label="Close"></button>
+                                            </div>
+                                            <div class="modal-body">
+                                                <ul>
+                                                    <li data-en="Date: December 1–5, 2025"
+                                                        data-ar="التاريخ: 1-5 ديسمبر 2025">Date: December 1–5, 2025</li>
+                                                    <br>
+                                                    <li data-en="Time: 9:00 AM – 6:00 PM daily"
+                                                        data-ar="الوقت: 9:00 صباحاً – 6:00 مساءً يومياً">Time: 9:00 AM –
+                                                        6:00 PM daily</li>
+                                                    <br>
+                                                    <li data-en="Location: Latakia Sports Complex"
+                                                        data-ar="الموقع: مجمع اللاذقية الرياضي">Location: Latakia Sports
+                                                        Complex</li>
+                                                    <br>
+                                                    <li data-en="A celebration of sportsmanship and talent among Syrian youth, featuring athletics, swimming, and team sports."
+                                                        data-ar="احتفال بالروح الرياضية والموهبة بين الشباب السوري، يضم ألعاب القوى والسباحة والرياضات الجماعية.">
+                                                        A celebration of sportsmanship and talent among Syrian youth,
+                                                        featuring athletics, swimming,
+                                                        and team sports.</li>
+                                                </ul>
+                                            </div>
+                                            <div class="modal-footer">
+                                                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal"
+                                                    data-en="Close" data-ar="إغلاق">Close</button>
+                                                <button type="button" class="btn btn-primary" data-en="Get a ticket"
+                                                    data-ar="احجز تذكرة">Get a ticket</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <section>
+            <h2 data-ar="أسماء الطلبة" data-en="students' name:">students' name:</h2>
+            <ul id="student">
+                <li class="user">
+                    <p>Amr shairea: amr_306948 <br></p>
+                    <img src="assets/img/Amr.jpeg" alt="" class="photo">
+                </li>
+                <li class="user">
+                    <p>Mohammad Alhelany: mohammad_303008 <br></p>
+                    <img src="/assets/img/muhammed.jpeg" alt="" class="photo">
+                </li>
+                <li class="user">
+                    <p>AbdAlrahman saer BouzAlasal: abdalrahman_287072 <br></p>
+                    <img src="assets/img/Abd_ulrahman.jpeg" alt="" class="photo">
+                </li>
+            </ul>
+        </section>
+    <footer>
+        <div>
+            <img src="assets/img/Facebook.png" alt="">
+            <img src="assets/img/Telegram.png" alt="">
+            <img src="assets/img/LinkedIn.png" alt="">
+            <img src="assets/img/Instagram.png" alt="">
+        </div>
+        <p data-ar="جميع الحقوق محفوظة ٢٠٢٥" data-en="all rights reserved 2025">all rights reserved 2025
+        </p>
+    </footer>
+    <script src="assets/js/main.js"></script>
+
+
+</body>
+
+</html>

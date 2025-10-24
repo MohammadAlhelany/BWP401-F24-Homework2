@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+
+<body class="body">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="./index.html" data-ar="الرئيسة" data-en="Home">Home</a></li>
+                <li><a href="evnets.html" data-ar="النشاطات" data-en="events">events</a></li>
+                <li><a href="./event.html" data-ar="تفاصيل النشاطات" data-en="events detail">events detail</a></li>
+                <li><a href="./about.html" data-ar="من نحن" data-en="about">about</a></li>
+                <li class="active"><a href="./contact.html" data-ar="تواصل" data-en="contact">contact</a></li>
+            </ul>
+            <button><img src="assets/img/close-icon.png"></button>
+        </nav>
+        <div>
+            <h1>
+                Wander Syria
+            </h1>
+            <div><img src="assets/img/logo.jpeg" alt="Logo"></div>
+
+            <button class="menu">
+                <img src="assets/img/Menu.png" alt="">
+            </button>
+            <button class="moon" id="mode">
+                <img src="assets/img/moon.png" alt="">
+            </button>
+            <div class="language-selector">
+                <img src="assets/img/America.png" alt="English" id="flag-en" class="lang-flag active"
+                    onclick="setLanguage('en')">
+
+                <img src="assets/img/Syria.png" alt="Arabic" id="flag-ar" class="lang-flag" onclick="setLanguage('ar')">
+            </div>
+        </div>
+    </header>
+    <main>
+        <form style="padding: 30px;">
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">
+                    <p data-en="User name" data-ar="اسم المستخدم">User name</p>
+                </label>
+                <input class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" placeholder="Your name"
+                    data-en-placeholder="Your name" data-ar-placeholder="اسمك">
+            </div>
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">
+                    <p data-en="Email address" data-ar="البريد الإلكتروني">Email address</p>
+                </label>
+                <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                    placeholder="input@eg.com" data-en-placeholder="input@eg.com" data-ar-placeholder="البريد@مثال.كم">
+                <div id="emailHelp" class="form-text">
+                    <p data-en="We'll never share your email with anyone else."
+                        data-ar="لن نشارك بريدك الإلكتروني مع أي شخص آخر أبداً.">
+                        We'll never share your email with anyone else.
+                    </p>
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label for="exampleInputEmail1" class="form-label">
+                    <p data-en="Message" data-ar="الرسالة">Message</p>
+                </label>
+                <textarea class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp"
+                    placeholder="Your Message" data-en-placeholder="Your Message"
+                    data-ar-placeholder="رسالتك"></textarea>
+            </div>
+            <div class="row" style="width: 18rem;">
+                <button type="submit" class="btn btn-primary" data-en="Submit" data-ar="إرسال">
+                    Submit
+                </button>
+            </div>
+        </form>
+    </main>
+    <footer>
+        <div>
+            <img src="assets/img/Facebook.png" alt="">
+            <img src="assets/img/Telegram.png" alt="">
+            <img src="assets/img/LinkedIn.png" alt="">
+            <img src="assets/img/Instagram.png" alt="">
+        </div>
+        <p data-ar="جميع الحقوق محفوظة ٢٠٢٥" data-en="all rights reserved 2025">all rights reserved 2025
+        </p>
+    </footer>
+</body>
+<script src="assets/js/main.js"></script>
+
+</html>

@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events</title>
+    <link rel="icon" type="image/jpg" href="assets/img/Wander Sryia.jpg">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <script src="assets/js/main.js" defer></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="body">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="./index.html" data-ar="الرئيسة" data-en="Home">Home</a></li>
+                <li class="active"><a href="evnets.html" data-ar="النشاطات" data-en="events">events</a></li>
+                <li><a href="./event.html" data-ar="تفاصيل النشاطات" data-en="events detail">events detail</a></li>
+                <li><a href="./about.html" data-ar="من نحن" data-en="about">about</a></li>
+                <li><a href="./contact.html" data-ar="تواصل" data-en="contact">contact</a></li>
+            </ul>
+            <button><img src="./assets/img/close-icon.png"></button>
+        </nav>
+        <div>
+            <h1>
+                Wander Syria
+            </h1>
+            <div><img src="./assets/img/logo.jpeg" alt="Logo"></div>
+            <button class="menu">
+                <img src="./assets/img/Menu.png" alt="">
+            </button>
+            <button class="moon" id="mode">
+                <img src="./assets/img/moon.png" alt="">
+            </button>
+            <div class="language-selector">
+                <img src="assets/img/America.png" alt="English" id="flag-en" class="lang-flag active"
+                    onclick="setLanguage('en')">
+
+                <img src="assets/img/Syria.png" alt="Arabic" id="flag-ar" class="lang-flag" onclick="setLanguage('ar')">
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Scroll to top button -->
+        <button onclick="topFunction()" id="myBtn" title="Go to top">
+            <img src="./assets/img/Arrow.png" alt="Arrow" style="height: 15px;">
+        </button>
+
+        <!-- Filters -->
+        <div class="row gap-2 justify-content-center m-3">
+            <div class="col-auto">
+                <div class="dropdown">
+                    <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false" data-ar="التصنيف" data-en="Section">
+                        Section
+                    </button>
+                    <ul class="dropdown-menu" id="filterSection">
+                        <li><button class="dropdown-item" type="button" data-filter="musicalEvent" data-en="Musical"
+                                data-ar="موسيقي">Musical</button></li>
+                        <li><button class="dropdown-item" type="button" data-filter="sportEvent" data-en="Sports"
+                                data-ar="رياضي">Sports</button></li>
+                        <li><button class="dropdown-item" type="button" data-filter="cultureEvent" data-en="Culture"
+                                data-ar="ثقافي">Culture</button></li>
+                        <li><button class="dropdown-item" type="button" data-filter="familyEvent" data-en="Family"
+                                data-ar="عائلي">Family</button></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-auto">
+                <div class="dropdown">
+                    <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false" data-ar="التاريخ" data-en="Date">
+                        Date
+                    </button>
+                    <ul class="dropdown-menu" id="filterDate">
+                        <li><button class="dropdown-item" type="button" data-filter="october" data-ar="تشرين الأول"
+                                data-en="October">October</button></li>
+                        <li><button class="dropdown-item" type="button" data-filter="november" data-ar="تشرين الثاني"
+                                data-en="Novembet">November</button></li>
+                        <li><button class="dropdown-item" type="button" data-filter="december" data-ar="كانون الأول"
+                                data-en="December">December</button></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="col-auto">
+                <div class="dropdown">
+                    <button class="btn btn-primary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                        aria-expanded="false" data-ar="الموقع" data-en="Location">
+                        Location
+                    </button>
+                    <ul class="dropdown-menu" id="filterLocation">
+                        <li><button class="dropdown-item" type="button" data-filter="damascus" data-ar="دمشق"
+                                data-en="Damascus">Damascus</button></li>
+                        <li><button class="dropdown-item" type="button" data-filter="lattakia" data-ar="اللاذقية"
+                                data-en="Lattakia">Lattakia</button></li>
+                        <li><button class="dropdown-item" type="button" data-filter="aleppo" data-ar="حلب"
+                                data-en="Aleppo">Aleppo</button></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Cards -->
+        <div class="container">
+            <div class="row justify-content-center" id="filterEvent">
+                <!-- Card 1 -->
+                <div class="col-auto card1">
+                    <div class="card" style="width: 18rem;" data-section="familyEvent" data-date="october"
+                        data-location="damascus">
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning"
+                            style="z-index: 1;" data-ar="عائلي" data-en="Family">
+                            Family
+                        </span>
+                        <img src="assets/img/Family/Outdoor Movie Night.png" class="d-block w-100">
+                        <div class="card-body">
+                            <h5 class="card-title" data-en="Outdoor Movie Night" data-ar="ليلة فلم في الفلاء">Outdoor
+                                Movie Night</h5>
+                            <p class="card-text" data-en="Bring your blankets and enjoy a family-friendly movie under
+                            the stars. Food stalls and popcorn available."
+                                data-ar="أحضروا بطانياتكم واستمتعوا بفلم عائلي تحت النجوم.">Bring your blankets and
+                                enjoy a family-friendly movie under the stars. Food stalls and popcorn available.</p>
+                            <a href="event.html#section2">
+                                <button type="button" class="btn btn-primary" data-ar="تفاصيل النشاط"
+                                    data-en="Event Details">Event Details</button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="col-auto card2">
+                    <div class="card" style="width: 18rem;" data-section="sportEvent" data-date="december"
+                        data-location="lattakia">
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success"
+                            style="z-index: 1;" data-ar="رياضة" data-en="Sports">
+                            Sports
+                        </span>
+                        <img src="assets/img/Sports/Olympics.png" class="d-block w-100" alt="...">
+                        <div class="card-body">
+                            <h5 class="card-title" data-ar="الألعاب الأولومبية" data-en="Olympics">Olympics</h5>
+                            <p class="card-text"
+                                data-en="A celebration of sportsmanship and talent among Syrian youth, featuring athletics, swimming, and team sports."
+                                data-ar="احتفال بالروح الرياضية والموهبة بين الشباب السوري، ويضم ألعاب القوى والسباحة والرياضات الجماعية.">
+                                A celebration of sportsmanship and talent among Syrian youth, featuring athletics,
+                                swimming, and team sports.</p>
+                            <a href="event.html#section5">
+                                <button type="button" class="btn btn-primary" data-ar="تفاصيل النشاط"
+                                    data-en="Event Details">
+                                    Event Details
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="col-auto card3">
+                    <div class="card" style="width: 18rem;" data-section="familyEvent" data-date="october"
+                        data-location="aleppo">
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning"
+                            style="z-index: 1;" data-en="Family" data-ar="عائلي">
+                            Family
+                        </span>
+                        <img src="assets/img/Family/Joyland.png" alt="img" />
+                        <div class="card-body">
+                            <h6 class="card-title" data-ar="مدينة الألعاب" data-en="Joyland">Joyland</h6>
+                            <p class="card-text"
+                                data-en="A fun-filled amusement park experience with rides, games, and kids’ shows."
+                                data-ar="حديقة مليئة بالتسلية والمرح بتجربة ألعاب ومسرحيات للأطفال.">A fun-filled
+                                amusement park experience with rides, games, and kids’ shows. Tickets available at the
+                                gate.</p>
+                            <a href="event.html#section1">
+                                <button type="button" class="btn btn-primary" data-ar="تفاصيل النشاط"
+                                    data-en="Event Details">
+                                    Event Details
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="col-auto card4">
+                    <div class="card" style="width: 18rem;" data-section="cultureEvent" data-date="october"
+                        data-location="aleppo">
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary"
+                            style="z-index: 1;" data-ar="ثقافي" data-en="Cultural">
+                            Cultural
+                        </span>
+                        <img src="assets/img/Cultural/Art Gallery.png" alt="img" />
+                        <div class="card-body">
+                            <h6 class="card-title" data-en="Art Gallery Exhibition" data-ar="معرض الفنون">Art Gallery
+                                Exhibition</h6>
+                            <p class="card-text"
+                                data-ar="معرض لأعمال الفنانين السوريين المعاصرين. جولات إرشادية متاحة في عطلات نهاية الأسبوع"
+                                data-en="Showcasing contemporary Syrian artists and their works. Guided tours available on weekends.">
+                                Showcasing contemporary Syrian artists and their works. Guided tours available on
+                                weekends.</p>
+                            <a href="event.html#section3">
+                                <button type="button" class="btn btn-primary" data-ar="تفاصيل النشاط"
+                                    data-en="Event Details">
+                                    Event Details
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+
+                <!-- Card 5 -->
+                <div class="col-auto card5">
+                    <div class="card" style="width: 18rem;" data-section="cultureEvent" data-date="november"
+                        data-location="damascus">
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-primary"
+                            style="z-index: 1;" data-ar="ثقافي" data-en="Cultural">
+                            Cultural
+                        </span>
+                        <img src="assets/img/Cultural/Syrian Museum.png" alt="img" />
+                        <div class="card-body">
+                            <h6 class="card-title" data-en="Museum Tour" data-ar="جولة في المتحف">Museum Tour</h6>
+                            <p class="card-text"
+                                data-en="Guided tours exploring Syria’s rich heritage, from ancient artifacts to Islamic art."
+                                data-ar="جولات إرشادية لاستكشاف التراث السوري الغني، من القطع الأثرية القديمة إلى الفن الإسلامي.">
+                                Guided tours exploring Syria’s rich heritage, from ancient artifacts to Islamic art.</p>
+                            <a href="event.html#section4">
+                                <button type="button" class="btn btn-primary" data-ar="تفاصيل النشاط"
+                                    data-en="Event Details">
+                                    Event Details
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- Card 6 -->
+                <div class="col-auto card6">
+                    <div class="card" style="width: 18rem;" data-section="musicalEvent" data-date="october"
+                        data-location="damascus">
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-info"
+                            style="z-index: 1;" data-ar="موسيقى" data-en="Musical">
+                            Musical
+                        </span>
+                        <img src="assets/img/Musical/Live Jazz Night.png" alt="img" />
+                        <div class="card-body">
+                            <h6 class="card-title" data-ar="" data-en="">Live Jazz Night</h6>
+                            <p class="card-text"
+                                data-en="Experience the soulful rhythms of live jazz in a cozy atmosphere."
+                                data-ar="استمتع بإيقاعات موسيقى الجاز الحية المؤثرة في جو مريح.">Experience the soulful
+                                rhythms of live jazz in a cozy atmosphere. Reservations recommended.</p>
+                            <a href="event.html#section7">
+                                <button type="button" class="btn btn-primary" data-ar="تفاصيل النشاط"
+                                    data-en="Event Details">
+                                    Event Details
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+
+                <!-- Card 7 -->
+                <div class="col-auto card7">
+                    <div class="card p-0" style="width: 18rem;" data-section="musicalEvent" data-date="november"
+                        data-location="damascus">
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-info"
+                            style="z-index: 1;" data-ar="موسيقى" data-en="Musical">
+                            Musical
+                        </span>
+                        <img src="assets/img/Musical/Opera Concert.png" alt="img" />
+                        <div class="card-body">
+                            <h6 class="card-title" data-ar="حفل الأوبرا" data-en="Opera Concert">Opera Concert</h6>
+                            <p class="card-text"
+                                data-en="artists. Formal dress code recommended. Tickets available online."
+                                data-ar="أمسية من عروض الأوبرا الكلاسيكية لفنانين سوريين وعالميين. يُنصح بالزي الرسمي. التذاكر متوفرة عبر الإنترنت">
+                                A night of classical opera performances by Syrian and international artists. Formal
+                                dress code recommended. Tickets available online.</p>
+                            <a href="event.html#section8">
+                                <button type="button" class="btn btn-primary" data-ar="تفاصيل النشاط"
+                                    data-en="Event Details">
+                                    Event Details
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="col-auto card8">
+                    <div class="card p-0" style="width: 18rem;" data-section="sportEvent" data-date="november"
+                        data-location="damascus">
+                        <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-success"
+                            style="z-index: 1;" data-ar="رياضي" data-en="Sports">
+                            Sports
+                        </span>
+                        <img src="assets/img/Sports/Marathon.png" alt="img" />
+                        <div class="card-body">
+                            <h6 class="card-title" data-ar="ماراثون" data-en="Marathon">Marathon</h6>
+                            <p class="card-text"
+                                data-en="Join runners from across the country for a marathon promoting health and unity. Categories for professionals and amateurs."
+                                data-ar="انضموا إلى عدّائين من جميع أنحاء البلاد في ماراثون يُعزز الصحة والوحدة. فئات العدّائين للمحترفين والهواة.">
+                                Join runners from across the country for a marathon promoting health and unity.
+                                Categories for professionals and amateurs. Registration required.</p>
+                            <a href="event.html#section6">
+                                <button type="button" class="btn btn-primary" data-ar="تفاصيل النشاط"
+                                    data-en="Event Details">
+                                    Event Details
+                                </button>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <footer>
+        <div>
+            <img src="./assets/img/Facebook.png" alt="">
+            <img src="./assets/img/Telegram.png" alt="">
+            <img src="./assets/img/LinkedIn.png" alt="">
+            <img src="./assets/img/Instagram.png" alt="">
+        </div>
+        <p data-ar="جميع الحقوق محفوظة ٢٠٢٥" data-en="all rights reserved 2025">all rights reserved 2025
+        </p>
+    </footer>
+
+</body>
+
+</html>
